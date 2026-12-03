@@ -1,0 +1,11 @@
+roll_no,name,branch,cgpa,active_backlogs,tenth_percent,twelfth_percent,gender,skills
+CS101,Ananya Rao,CSE,8.7,0,92.0,89.5,Female,"Python,SQL"
+CS102,Rahul Verma,CSE,6.2,2,78.0,74.0,Male,Java
+IT201,Sneha Iyer,IT,7.9,0,85.0,88.0,Female,"Python,React"
+EC301,Karthik M,ECE,7.1,1,80.0,76.0,Male,"C,Embedded"
+CS103,Divya Sharma,CSE,9.1,0,95.0,91.0,Female,"Python,ML,SQL"
+ME401,Arjun Das,MECH,6.8,0,72.0,70.0,Male,AutoCAD
+IT202,Priya Menon,IT,7.4,0,83.0,80.0,Female,"Java,SQL"
+CS104,Vikram Singh,CSE,5.9,3,65.0,60.0,Male,C++
+AI501,Meera Nair,AI & DS,8.3,0,90.0,87.0,Female,"Python,ML"
+EE601,Suresh Kumar,EEE,7.0,1,77.0,75.0,Male,MATLAB
